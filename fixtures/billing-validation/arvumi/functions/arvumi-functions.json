@@ -1,0 +1,1 @@
+{"version":1,"runtime":"node","routes":[{"path":"/api/usage","entrypoint":"usage.cjs","env":[],"settings":{"cpu_millis":100,"memory_mib":256,"max_concurrency":2,"timeout_seconds":10}}]}
